@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0a2862, #1e90ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.bank-container {
+  background: rgb(139, 53, 53);
+  width: 320px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #0a2862;
+}
+
+.balance {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #3d2d61;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #0a2862;
+  color: rgb(54, 21, 85);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e90ff;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+}
